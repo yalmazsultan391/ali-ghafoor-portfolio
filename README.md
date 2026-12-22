@@ -13,7 +13,7 @@ Ali Ghafoor plans and manages paid Facebook and Instagram campaigns, using audie
 ## What the Portfolio Covers
 
 - Introduction and areas of focus
-- Education: Bachelor of Science in Computer Science (BSCS), Iqra University, Islamabad
+- Education: BS Computer Science undergraduate, The Islamia University of Bahawalpur
 - Tools: Meta Business Suite, Ads Manager, Google Ads, Canva, CapCut and Google Analytics
 - Work areas: Meta Ads, lead generation, sales and conversion campaigns, social media management, ad creative design, audience targeting and retargeting, campaign optimization and reporting
 - Selected campaign results from managed Meta Ads campaigns

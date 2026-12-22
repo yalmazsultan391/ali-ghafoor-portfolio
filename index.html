@@ -57,9 +57,8 @@ img{max-width:100%}
 .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;height:72px}
 .brand{display:flex;align-items:center;gap:12px;font-family:'Space Grotesk',sans-serif;font-weight:800;font-size:1.08rem;letter-spacing:.01em}
 .brand-mark{
-  width:42px;height:42px;border-radius:13px;background:var(--grad);
-  display:flex;align-items:center;justify-content:center;
-  font-size:.95rem;font-weight:800;color:#fff;letter-spacing:.04em;
+  width:44px;height:44px;border-radius:13px;object-fit:cover;object-position:center 18%;
+  border:2px solid rgba(132,204,22,.65);
   box-shadow:0 10px 26px rgba(34,197,94,.5);
 }
 .brand small{display:block;font-family:'Inter',sans-serif;font-weight:500;font-size:.68rem;color:var(--muted);letter-spacing:.14em;text-transform:uppercase}
@@ -87,7 +86,7 @@ img{max-width:100%}
 .menu-btn.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
 
 /* ---------- Hero ---------- */
-.hero{position:relative;padding:168px 0 84px}
+.hero{position:relative;padding:152px 0 34px}
 .hero::before{
   content:"";position:absolute;inset:0;pointer-events:none;
   background-image:linear-gradient(rgba(134,239,172,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(134,239,172,.05) 1px,transparent 1px);
@@ -105,7 +104,7 @@ img{max-width:100%}
 .hero h1{font-size:clamp(2.9rem,6.4vw,4.7rem);font-weight:800;margin:24px 0 8px}
 .hero-role{font-size:clamp(1.2rem,2.6vw,1.55rem);font-weight:700;color:#bbf7d0;margin-bottom:20px}
 .hero p.lead{color:var(--muted);font-size:1.1rem;max-width:560px;margin-bottom:36px}
-.hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:44px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:34px}
 .btn{
   display:inline-flex;align-items:center;gap:10px;padding:15px 30px;border-radius:999px;
   font-weight:700;font-size:.98rem;transition:transform .25s,box-shadow .25s,background .25s;
@@ -141,8 +140,8 @@ img{max-width:100%}
   width:40px;height:40px;flex:none;border-radius:12px;background:var(--grad);
   display:flex;align-items:center;justify-content:center;font-size:1.05rem;color:#fff;
 }
-.chip-1{top:64px;left:-84px}
-.chip-2{bottom:56px;right:-84px}
+.chip-1{bottom:118px;left:-78px}
+.chip-2{bottom:26px;right:-70px}
 @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
 .chip{animation:floaty 5.5s ease-in-out infinite}
 .chip-2{animation-delay:2.4s}
@@ -199,7 +198,7 @@ section{padding:96px 0;position:relative}
   box-shadow:0 22px 48px rgba(34,197,94,.5);
 }
 .edu-badge .deg{font-family:'Space Grotesk',sans-serif;font-size:1.55rem;font-weight:800;line-height:1}
-.edu-badge .deg-sub{font-size:.68rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;opacity:.85;margin-top:5px}
+.edu-badge .deg-sub{font-size:.56rem;font-weight:700;letter-spacing:.07em;white-space:nowrap;text-transform:uppercase;opacity:.85;margin-top:5px}
 .edu-main h3{font-size:1.55rem;font-weight:800;margin-bottom:6px}
 .edu-main .uni{font-size:1.08rem;font-weight:600;color:var(--cyan);margin-bottom:12px}
 .edu-main p{color:var(--muted);max-width:640px}
@@ -230,11 +229,6 @@ section{padding:96px 0;position:relative}
 /* services */
 .services-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
 .service{padding:30px 26px;position:relative;overflow:hidden}
-.service::before{
-  content:attr(data-num);position:absolute;top:14px;right:20px;
-  font-family:'Space Grotesk',sans-serif;font-size:2.6rem;font-weight:800;
-  color:rgba(134,239,172,.13);line-height:1;
-}
 .service .s-icon{font-size:1.7rem;margin-bottom:16px;display:block}
 .service h3{font-size:1.05rem;font-weight:700;margin-bottom:8px;position:relative}
 .service p{color:var(--muted);font-size:.92rem;position:relative}
@@ -313,11 +307,11 @@ section{padding:96px 0;position:relative}
 .bar-after{background:var(--grad);box-shadow:0 0 18px rgba(34,197,94,.65)}
 .growth.in .bar-fill{width:var(--w)}
 .growth-foot{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
-.growth-foot span{
+.growth-foot>span{
   padding:8px 15px;border-radius:999px;font-size:.84rem;font-weight:600;color:#dcfce7;
   background:rgba(255,255,255,.05);border:1px solid var(--border);
 }
-.growth-foot span b{color:#fff}
+.growth-foot>span b{color:#fff}
 
 /* contact */
 .contact-shell{
@@ -347,8 +341,9 @@ section{padding:96px 0;position:relative}
 footer{border-top:1px solid rgba(134,239,172,.12);padding:38px 0 34px;color:var(--muted);font-size:.92rem}
 .footer-row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
 .footer-credit{text-align:center;margin-top:20px;padding-top:20px;border-top:1px solid rgba(134,239,172,.08)}
-.footer-credit a{color:#a3e635;font-weight:700}
-.footer-credit a:hover{color:#fff;text-decoration:underline}
+.footer-credit{color:#e8c766;font-weight:600}
+.footer-credit a{color:#f5c542;font-weight:800;text-shadow:0 0 18px rgba(245,197,66,.45)}
+.footer-credit a:hover{color:#ffe08a;text-decoration:underline}
 
 /* reveal */
 .reveal{opacity:0;transform:translateY(30px);transition:opacity .85s ease,transform .85s cubic-bezier(.2,.8,.25,1)}
@@ -357,7 +352,7 @@ footer{border-top:1px solid rgba(134,239,172,.12);padding:38px 0 34px;color:var(
 
 /* responsive */
 @media(max-width:1080px){
-  .chip-1{left:-26px}.chip-2{right:-26px}
+  .chip-1{left:-30px}.chip-2{right:-30px}
   .services-grid{grid-template-columns:repeat(2,1fr)}
 }
 @media(max-width:920px){
@@ -370,7 +365,7 @@ footer{border-top:1px solid rgba(134,239,172,.12);padding:38px 0 34px;color:var(
   .nav-links a{text-align:center;padding:13px}
   .nav-links .nav-cta{margin-top:8px}
   .menu-btn{display:flex}
-  .hero{padding:138px 0 70px}
+  .hero{padding:126px 0 26px}
   .hero-grid{grid-template-columns:1fr;gap:56px}
   .hero p.lead{max-width:100%}
   .strip-grid{grid-template-columns:repeat(2,1fr)}
@@ -388,8 +383,8 @@ footer{border-top:1px solid rgba(134,239,172,.12);padding:38px 0 34px;color:var(
   .chip .chip-num{font-size:1.02rem}
   .chip .chip-label{max-width:104px;font-size:.7rem}
   .chip .chip-icon{width:34px;height:34px;font-size:.92rem}
-  .chip-1{top:-26px;left:6px}
-  .chip-2{bottom:-26px;right:6px}
+  .chip-1{bottom:104px;left:-4px}
+  .chip-2{bottom:-24px;right:2px}
   .hero-cta .btn{flex:1;justify-content:center;padding:15px 18px}
   .contact-shell{padding:54px 24px}
   .growth{padding:30px 24px 26px}
@@ -408,7 +403,7 @@ h1,h2,h3,h4{letter-spacing:-.02em}
 .nav-links a{border-radius:10px}
 .eyebrow,.sec-tag{border-radius:8px}
 .sec-tag{border-left:4px solid #a3e635}
-.trust-strip span,.tag,.edu-tags span,.growth-foot span,.contact-meta span{border-radius:9px}
+.trust-strip span,.tag,.edu-tags span,.growth-foot>span,.contact-meta span{border-radius:9px}
 .hero-photo-wrap{transform:rotate(1.6deg)}
 .hero-photo-ring{border-radius:36px;padding:6px}
 .hero-photo{border-radius:31px;aspect-ratio:4/5.05}
@@ -421,14 +416,8 @@ h1,h2,h3,h4{letter-spacing:-.02em}
 .growth-avatar{color:#04150c;border-radius:14px}
 .point .p-icon,.tool-icon{border-radius:13px}
 .sec-head{position:relative}
-.sec-head::before{
-  content:attr(data-num);position:absolute;top:-58px;right:0;z-index:-1;
-  font-family:'Space Grotesk',sans-serif;font-size:7.5rem;font-weight:700;line-height:1;
-  color:transparent;-webkit-text-stroke:1.5px rgba(163,230,53,.20);
-}
-.sec-head.center::before{right:50%;transform:translateX(50%)}
 .marquee{
-  margin:26px 0 8px;padding:17px 0;background:linear-gradient(92deg,#a3e635,#22c55e 55%,#14b8a6);
+  margin:14px 0 6px;padding:17px 0;background:linear-gradient(92deg,#a3e635,#22c55e 55%,#14b8a6);
   transform:rotate(-1.1deg) scale(1.02);overflow:hidden;box-shadow:0 24px 50px rgba(34,197,94,.28);
 }
 .marquee-track{display:flex;gap:0;width:max-content;animation:marquee 30s linear infinite}
@@ -437,7 +426,7 @@ h1,h2,h3,h4{letter-spacing:-.02em}
   text-transform:uppercase;color:#04150c;padding:0 26px;white-space:nowrap;
 }
 @keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-@media(max-width:580px){.hero-photo-wrap{margin:22px 0}.sec-head::before{font-size:4.6rem;top:-36px}}
+@media(max-width:580px){.hero-photo-wrap{margin:14px 0 30px}}
 </style>
 </head>
 <body>
@@ -445,7 +434,7 @@ h1,h2,h3,h4{letter-spacing:-.02em}
 
 <nav class="nav">
   <div class="wrap nav-inner">
-    <a class="brand" href="#home"><span class="brand-mark">AG</span><span>Ali Ghafoor<small>Digital Marketing</small></span></a>
+    <a class="brand" href="#home"><img class="brand-mark" src="ali-ghafoor.jpg" alt="Ali Ghafoor"><span>Ali Ghafoor<small>Digital Marketing</small></span></a>
     <ul class="nav-links" id="navLinks">
       <li><a href="#about">About</a></li>
       <li><a href="#tools">Tools</a></li>
@@ -482,11 +471,11 @@ h1,h2,h3,h4{letter-spacing:-.02em}
       </div>
       <div class="chip chip-1">
         <span class="chip-icon">&#127919;</span>
-        <span><span class="chip-num">45 Leads</span><br><span class="chip-label">in one campaign at $1.20 per lead</span></span>
+        <span><span class="chip-num"><span data-count="45">0</span> Leads</span><br><span class="chip-label">in one campaign at $1.20 per lead</span></span>
       </div>
       <div class="chip chip-2">
         <span class="chip-icon">&#128200;</span>
-        <span><span class="chip-num">89.2K</span><br><span class="chip-label">followers grown on a managed account</span></span>
+        <span><span class="chip-num"><span data-count="89.2" data-decimals="1">0</span>K</span><br><span class="chip-label">followers grown on a managed account</span></span>
       </div>
     </div>
   </div>
@@ -516,7 +505,7 @@ h1,h2,h3,h4{letter-spacing:-.02em}
 
 <section id="about">
   <div class="wrap">
-    <div class="sec-head reveal" data-num="01">
+    <div class="sec-head reveal">
       <span class="sec-tag">Introduction</span>
       <h2>Results driven marketing, <span class="grad-text">built on data</span></h2>
     </div>
@@ -554,16 +543,16 @@ h1,h2,h3,h4{letter-spacing:-.02em}
 
 <section id="education" style="padding-top:10px">
   <div class="wrap">
-    <div class="sec-head reveal" data-num="02">
+    <div class="sec-head reveal">
       <span class="sec-tag">Education Background</span>
       <h2>A technical foundation for <span class="grad-text">modern marketing</span></h2>
     </div>
     <div class="glass edu-card reveal">
-      <div class="edu-badge"><span class="deg">BSCS</span><span class="deg-sub">Degree</span></div>
+      <div class="edu-badge"><span class="deg">BSCS</span><span class="deg-sub">Undergraduate</span></div>
       <div class="edu-main">
-        <h3>Bachelor of Science in Computer Science</h3>
-        <div class="uni">Iqra University, Islamabad</div>
-        <p>The degree built a strong technical foundation that supports digital marketing work every day, from analytics and web technologies to data analysis and understanding audience behavior online.</p>
+        <h3>BS Computer Science, Undergraduate</h3>
+        <div class="uni">The Islamia University of Bahawalpur</div>
+        <p>Currently studying computer science, building a strong technical foundation that supports digital marketing work every day, from analytics and web technologies to data analysis and understanding audience behavior online.</p>
       </div>
       <div class="edu-tags">
         <span>Analytics</span><span>Web Technologies</span><span>Data Analysis</span><span>Audience Behavior</span>
@@ -574,7 +563,7 @@ h1,h2,h3,h4{letter-spacing:-.02em}
 
 <section id="tools">
   <div class="wrap">
-    <div class="sec-head center reveal" data-num="03">
+    <div class="sec-head center reveal">
       <span class="sec-tag">Tools and Technologies</span>
       <h2>The stack behind <span class="grad-text">the campaigns</span></h2>
       <p>Professional platforms used daily for campaign management, creative production and performance measurement.</p>
@@ -592,27 +581,27 @@ h1,h2,h3,h4{letter-spacing:-.02em}
 
 <section id="services" style="padding-top:10px">
   <div class="wrap">
-    <div class="sec-head center reveal" data-num="04">
+    <div class="sec-head center reveal">
       <span class="sec-tag">Work Experience</span>
       <h2>What I <span class="grad-text">do best</span></h2>
       <p>From the first audience test to the final performance report, these are the areas I work in every day.</p>
     </div>
     <div class="services-grid">
-      <div class="glass service hover-lift reveal" data-num="01"><span class="s-icon">&#127919;</span><h3>Meta Ads Specialist</h3><p>Complete Meta advertising, planned, launched and optimized.</p></div>
-      <div class="glass service hover-lift reveal d1" data-num="02"><span class="s-icon">&#128241;</span><h3>Facebook and Instagram Ads</h3><p>Paid campaigns across both platforms, matched to your audience.</p></div>
-      <div class="glass service hover-lift reveal d2" data-num="03"><span class="s-icon">&#129522;</span><h3>Lead Generation Campaigns</h3><p>Campaigns built to bring in quality leads at a controlled cost.</p></div>
-      <div class="glass service hover-lift reveal d3" data-num="04"><span class="s-icon">&#128722;</span><h3>Sales and Conversion Campaigns</h3><p>Funnels focused on purchases and measurable conversions.</p></div>
-      <div class="glass service hover-lift reveal" data-num="05"><span class="s-icon">&#128172;</span><h3>Social Media Management</h3><p>Day to day account management that keeps brands active and growing.</p></div>
-      <div class="glass service hover-lift reveal d1" data-num="06"><span class="s-icon">&#9998;</span><h3>Ad Creative Design</h3><p>Scroll stopping ad visuals designed to earn the click.</p></div>
-      <div class="glass service hover-lift reveal d2" data-num="07"><span class="s-icon">&#128101;</span><h3>Audience Targeting and Retargeting</h3><p>Precise targeting, plus retargeting that brings warm audiences back.</p></div>
-      <div class="glass service hover-lift reveal d3" data-num="08"><span class="s-icon">&#128203;</span><h3>Campaign Optimization and Reporting</h3><p>Continuous optimization with clear, honest performance reporting.</p></div>
+      <div class="glass service hover-lift reveal"><span class="s-icon">&#127919;</span><h3>Meta Ads Specialist</h3><p>Complete Meta advertising, planned, launched and optimized.</p></div>
+      <div class="glass service hover-lift reveal d1"><span class="s-icon">&#128241;</span><h3>Facebook and Instagram Ads</h3><p>Paid campaigns across both platforms, matched to your audience.</p></div>
+      <div class="glass service hover-lift reveal d2"><span class="s-icon">&#129522;</span><h3>Lead Generation Campaigns</h3><p>Campaigns built to bring in quality leads at a controlled cost.</p></div>
+      <div class="glass service hover-lift reveal d3"><span class="s-icon">&#128722;</span><h3>Sales and Conversion Campaigns</h3><p>Funnels focused on purchases and measurable conversions.</p></div>
+      <div class="glass service hover-lift reveal"><span class="s-icon">&#128172;</span><h3>Social Media Management</h3><p>Day to day account management that keeps brands active and growing.</p></div>
+      <div class="glass service hover-lift reveal d1"><span class="s-icon">&#9998;</span><h3>Ad Creative Design</h3><p>Scroll stopping ad visuals designed to earn the click.</p></div>
+      <div class="glass service hover-lift reveal d2"><span class="s-icon">&#128101;</span><h3>Audience Targeting and Retargeting</h3><p>Precise targeting, plus retargeting that brings warm audiences back.</p></div>
+      <div class="glass service hover-lift reveal d3"><span class="s-icon">&#128203;</span><h3>Campaign Optimization and Reporting</h3><p>Continuous optimization with clear, honest performance reporting.</p></div>
     </div>
   </div>
 </section>
 
 <section id="results">
   <div class="wrap">
-    <div class="sec-head center reveal" data-num="05">
+    <div class="sec-head center reveal">
       <span class="sec-tag">Social Media Campaign Results</span>
       <h2>Numbers from <span class="grad-text">real campaigns</span></h2>
       <p>Selected results from managed Meta Ads campaigns, exactly as reported in Ads Manager.</p>
@@ -628,37 +617,37 @@ h1,h2,h3,h4{letter-spacing:-.02em}
       <div class="results-grid">
         <div class="result">
           <div class="r-tag">Lead Generation</div>
-          <div class="r-big">45 <span class="grad-text">leads</span></div>
+          <div class="r-big"><span data-count="45">0</span> <span class="grad-text">leads</span></div>
           <div class="r-cost">$1.20 per lead</div>
           <div class="r-meta"><span>$54.00 spent</span><span>7,767 reach</span><span>12,234 impressions</span></div>
         </div>
         <div class="result">
           <div class="r-tag">Lead Generation</div>
-          <div class="r-big">25 <span class="grad-text">leads</span></div>
+          <div class="r-big"><span data-count="25">0</span> <span class="grad-text">leads</span></div>
           <div class="r-cost">$0.97 per lead</div>
           <div class="r-meta"><span>$24.29 spent</span><span>8,654 reach</span><span>11,254 impressions</span></div>
         </div>
         <div class="result">
           <div class="r-tag">Messaging</div>
-          <div class="r-big">31 <span class="grad-text">conversations</span></div>
+          <div class="r-big"><span data-count="31">0</span> <span class="grad-text">conversations</span></div>
           <div class="r-cost">$0.13 per conversation started</div>
           <div class="r-meta"><span>$4.13 spent</span><span>2.02% CTR</span></div>
         </div>
         <div class="result">
           <div class="r-tag">Traffic</div>
-          <div class="r-big">2,025 <span class="grad-text">link clicks</span></div>
+          <div class="r-big"><span data-count="2025">0</span> <span class="grad-text">link clicks</span></div>
           <div class="r-cost">$0.01 per link click</div>
           <div class="r-meta"><span>$21.45 spent</span><span>$0.01 CPC</span></div>
         </div>
         <div class="result">
           <div class="r-tag">Sales</div>
-          <div class="r-big">6 <span class="grad-text">purchases</span></div>
+          <div class="r-big"><span data-count="6">0</span> <span class="grad-text">purchases</span></div>
           <div class="r-cost">A$9.65 per website purchase</div>
           <div class="r-meta"><span>A$57.92 spent</span><span>Website conversions</span></div>
         </div>
         <div class="result">
           <div class="r-tag">Engagement</div>
-          <div class="r-big">110 <span class="grad-text">follows</span></div>
+          <div class="r-big"><span data-count="110">0</span> <span class="grad-text">follows</span></div>
           <div class="r-cost">$0.0290 per follow or like</div>
           <div class="r-meta"><span>$3.19 spent</span><span>Page growth</span></div>
         </div>
@@ -670,7 +659,7 @@ h1,h2,h3,h4{letter-spacing:-.02em}
 
 <section id="designs" style="padding-top:10px">
   <div class="wrap">
-    <div class="sec-head center reveal" data-num="06">
+    <div class="sec-head center reveal">
       <span class="sec-tag">Social Media Post Design</span>
       <h2>Ad creatives that <span class="grad-text">stop the scroll</span></h2>
       <p>A selection of social media post design work across beauty, fashion, food and marketing brands.</p>
@@ -706,7 +695,7 @@ h1,h2,h3,h4{letter-spacing:-.02em}
 
 <section id="growth">
   <div class="wrap">
-    <div class="sec-head center reveal" data-num="07">
+    <div class="sec-head center reveal">
       <span class="sec-tag">Social Media Managed Accounts</span>
       <h2>Accounts grown, <span class="grad-text">before and after</span></h2>
       <p>Consistent content and management turning quiet profiles into active, growing communities.</p>
@@ -718,14 +707,14 @@ h1,h2,h3,h4{letter-spacing:-.02em}
           <div><h3>@inhypenails</h3><p>Instagram account growth</p></div>
         </div>
         <div class="growth-row">
-          <div class="g-labels"><span class="g-when">Before</span><span class="g-val">8 followers</span></div>
+          <div class="g-labels"><span class="g-when">Before</span><span class="g-val"><span data-count="8">0</span> followers</span></div>
           <div class="bar-track"><div class="bar-fill bar-before" style="--w:4%"></div></div>
         </div>
         <div class="growth-row">
-          <div class="g-labels"><span class="g-when">After</span><span class="g-val grad-text">10K followers</span></div>
+          <div class="g-labels"><span class="g-when">After</span><span class="g-val grad-text"><span data-count="10">0</span>K followers</span></div>
           <div class="bar-track"><div class="bar-fill bar-after" style="--w:100%"></div></div>
         </div>
-        <div class="growth-foot"><span><b>310</b> posts published</span><span>Grown from <b>8 to 10K</b></span></div>
+        <div class="growth-foot"><span><b><span data-count="310">0</span></b> posts published</span><span>Grown from <b>8 to 10K</b></span></div>
       </div>
       <div class="glass growth reveal d1">
         <div class="growth-head">
@@ -733,14 +722,14 @@ h1,h2,h3,h4{letter-spacing:-.02em}
           <div><h3>@thisoldhudson</h3><p>Instagram account growth</p></div>
         </div>
         <div class="growth-row">
-          <div class="g-labels"><span class="g-when">Before</span><span class="g-val">9.2K followers</span></div>
+          <div class="g-labels"><span class="g-when">Before</span><span class="g-val"><span data-count="9.2" data-decimals="1">0</span>K followers</span></div>
           <div class="bar-track"><div class="bar-fill bar-before" style="--w:12%"></div></div>
         </div>
         <div class="growth-row">
-          <div class="g-labels"><span class="g-when">After</span><span class="g-val grad-text">89.2K followers</span></div>
+          <div class="g-labels"><span class="g-when">After</span><span class="g-val grad-text"><span data-count="89.2" data-decimals="1">0</span>K followers</span></div>
           <div class="bar-track"><div class="bar-fill bar-after" style="--w:100%"></div></div>
         </div>
-        <div class="growth-foot"><span><b>1,715</b> posts published</span><span>Grown from <b>9.2K to 89.2K</b></span></div>
+        <div class="growth-foot"><span><b><span data-count="1715">0</span></b> posts published</span><span>Grown from <b>9.2K to 89.2K</b></span></div>
       </div>
     </div>
   </div>
@@ -812,14 +801,17 @@ if ('IntersectionObserver' in window) {
   showAll();
 }
 
-/* animated counters */
+/* animated counters: every counter starts at 0 and counts to its final value */
 function animateCount(el){
+  if (el.dataset.done) return;
+  el.dataset.done = '1';
   var target = parseFloat(el.getAttribute('data-count'));
   var decimals = parseInt(el.getAttribute('data-decimals') || '0', 10);
   var dur = 1700, start = null;
   function fmt(v){
     return decimals > 0 ? v.toFixed(decimals) : Math.round(v).toLocaleString('en-US');
   }
+  el.textContent = fmt(0);
   function step(ts){
     if (!start) start = ts;
     var p = Math.min((ts - start) / dur, 1);
@@ -830,24 +822,27 @@ function animateCount(el){
   requestAnimationFrame(step);
 }
 var counters = document.querySelectorAll('[data-count]');
+function counterInView(el){
+  var r = el.getBoundingClientRect();
+  return r.top < window.innerHeight * 0.92 && r.bottom > 0;
+}
+function checkCounters(){
+  counters.forEach(function(el){ if (!el.dataset.done && counterInView(el)) animateCount(el); });
+}
 if ('IntersectionObserver' in window) {
   var cio = new IntersectionObserver(function(entries){
     entries.forEach(function(e){
       if (e.isIntersecting) { animateCount(e.target); cio.unobserve(e.target); }
     });
-  }, {threshold: 0.4});
+  }, {threshold: 0.25});
   counters.forEach(function(el){ cio.observe(el); });
 } else {
   counters.forEach(animateCount);
 }
-setTimeout(function(){
-  counters.forEach(function(el){
-    if (el.textContent === '0') {
-      var r = el.getBoundingClientRect();
-      if (r.top < window.innerHeight) animateCount(el);
-    }
-  });
-}, 2600);
+/* fallback: if the observer ever misses, in-view counters still run from 0 */
+window.addEventListener('scroll', checkCounters, {passive:true});
+setInterval(checkCounters, 900);
+checkCounters();
 
 /* scroll spy */
 var spySections = ['about','tools','services','results','designs','growth','contact'];

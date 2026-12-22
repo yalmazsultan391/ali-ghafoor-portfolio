@@ -27,4 +27,4 @@ Ali Ghafoor plans and manages paid Facebook and Instagram campaigns, using audie
 
 ## Tech
 
-A single self-contained `index.html` with inline CSS and JavaScript, hosted on GitHub Pages. No build step is required. To run it locally, open `index.html` in any modern browser.
+A single `index.html` with inline CSS and JavaScript plus the portrait image `ali-ghafoor.jpg`, hosted on GitHub Pages. No build step is required. To run it locally, open `index.html` in any modern browser.
